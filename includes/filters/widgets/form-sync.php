@@ -121,8 +121,6 @@ class Form_Sync extends \Elementor\Jet_Smart_Filters_Base_Widget {
 	}
 
 	protected function render() {
-		jet_engine_form_sync()->assets->frontend();
-
 		jet_smart_filters()->set_filters_used();
 		$this->add_render_attribute(
 			'_wrapper',
@@ -138,5 +136,4 @@ class Form_Sync extends \Elementor\Jet_Smart_Filters_Base_Widget {
 
 		jet_smart_filters()->filter_types->render_filter_template( $this->get_widget_fiter_type(), $args );
 	}
-
 }
